@@ -43,6 +43,9 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gemini_--_Antigravity-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Maestri-30363D?style=for-the-badge"/>
 </p>
 
 ### 📚 Base técnica
@@ -73,7 +76,7 @@
 
 | Projeto | O que faz | Stack | Link |
 |:--|:--|:--|:--:|
-| 🤖 **Saphire** | Bot de Discord multifuncional ("a little giant bot"), com API própria, banco de dados, tradução e integração com IA | TypeScript · Discord.js · MongoDB · Redis · Express · Socket.io | [SaphireTS](https://github.com/SaphireBot/SaphireTS) · [API](https://github.com/SaphireBot/API) |
+| 🤖 **Saphire** <sub>(descontinuado)</sub> | Bot de Discord multifuncional ("a little giant bot"), com API própria, banco de dados, tradução e integração com IA | TypeScript · Discord.js · MongoDB · Redis · Express · Socket.io | [SaphireTS](https://github.com/SaphireBot/SaphireTS) · [API](https://github.com/SaphireBot/API) |
 | 📦 **djs-protofy** | Biblioteca publicada no npm que facilita o uso do discord.js por meio de prototypes | TypeScript · Discord.js · npm | [GitHub](https://github.com/Astro-Bunker/djs-protofy) · [npm](https://www.npmjs.com/package/djs-protofy) |
 | 🏗️ **Plataforma das Engenharias Senac** | Plataforma do Comitê das Engenharias: vitrine de projetos dos alunos e Manufatura Digital, para pedidos de impressão 3D | Next.js · React · Tailwind · C# .NET · SQL Server · Docker | [Projetos](https://projetos.engsenac.com.br) · [Site](https://engsenac.com.br) |
 
@@ -83,7 +86,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rodycouto&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rodycouto&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" alt="GitHub Stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodycouto&layout=compact&theme=github_dark&hide_border=true&langs_count=8&locale=pt-br" alt="Linguagens mais usadas"/>
 
 <br/>
