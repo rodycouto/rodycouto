@@ -1,35 +1,35 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Rodrigo%20Couto&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI&descAlignY=58&descSize=18" width="100%" alt="Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Rodrigo%20Couto&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Engenharia%20da%20Computa%C3%A7%C3%A3o%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20IA&descAlignY=58&descSize=18" width="100%" alt="Banner"/>
 
-<a href="https://github.com/rodycouto/rodycouto/blob/main/README.md"><img src="https://img.shields.io/badge/🇧🇷_Português-ver_versão-30363d?style=flat-square" alt="Português"/></a>
-<a href="https://github.com/rodycouto/rodycouto/blob/main/README.en.md"><img src="https://img.shields.io/badge/🇺🇸_English-selected-1f6feb?style=flat-square" alt="English"/></a>
+<a href="https://github.com/rodycouto/rodycouto/blob/main/README.md"><img src="https://img.shields.io/badge/🇧🇷_Português-selecionado-1f6feb?style=flat-square" alt="Português"/></a>
+<a href="https://github.com/rodycouto/rodycouto/blob/main/README.en.md"><img src="https://img.shields.io/badge/🇺🇸_English-ver_versão-30363d?style=flat-square" alt="English"/></a>
 
 <br/><br/>
 
 <a href="https://github.com/rodycouto">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Rody+%F0%9F%91%8B;Computer+Engineering+student;IT+Intern+%40+Minebea;Building+with+TypeScript+and+Node.js;On+my+way+to+neural+networks+%F0%9F%A7%A0" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Rody+%F0%9F%91%8B;Estudante+de+Engenharia+da+Computa%C3%A7%C3%A3o;Estagi%C3%A1rio+de+TI+%40+Minebea;Construindo+com+TypeScript+e+Node.js;Rumo+%C3%A0s+redes+neurais+%F0%9F%A7%A0" alt="Typing SVG"/>
 </a>
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+## 👨‍💻 Sobre mim
 
-- 🎓 Studying **Computer Engineering** at **Centro Universitário Senac Santo Amaro** (São Paulo), with an AI emphasis
-- 💼 **IT Intern** at **Minebea**: software development, desktop support, Active Directory and process automation
-- 🏛️ I lead the Logistics division of Senac's **Engineering Committee** and I'm a class representative
-- 🧠 Interests: **web development**, **artificial intelligence** and **neural networks**
-- 🤖 I've been building Discord bots for years; the biggest one is **Saphire**
-- 🎧 Off the keyboard: **Marvel**, **anime** and **music**
-- 📫 Reach me at: **rodrigo.couto.santos@hotmail.com**
+- 🎓 Cursando **Engenharia da Computação** no **Centro Universitário Senac Santo Amaro**, com ênfase em IA
+- 💼 **Estagiário de TI** na **Minebea**: desenvolvimento de software, suporte, Active Directory e automação de processos
+- 🏛️ Lidero a divisão de Logística do **Comitê das Engenharias** do Senac e sou representante de turma
+- 🧠 Interesses: **desenvolvimento web**, **inteligência artificial** e **redes neurais**
+- 🤖 Desenvolvo bots de Discord há anos, o maior deles é a **Saphire**
+- 🎧 Fora do código: **Marvel**, **anime** e **música**
+- 📫 Fale comigo: **rodrigo.couto.santos@hotmail.com**
 
 ---
 
-## 🛠️ Tech stack
+## 🛠️ Tecnologias
 
-### ⚡ Daily use
+### ⚡ Uso no dia a dia
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
@@ -45,7 +45,7 @@
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
 </p>
 
-### 📚 Solid foundation
+### 📚 Base técnica
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
@@ -59,53 +59,53 @@
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
 
-### 🌱 Currently learning
+### 🌱 Estudando agora
 <p>
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI_&_Neural_Networks-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IA_&_Redes_Neurais-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
 </p>
 
 ---
 
-## 🚀 Featured projects
+## 🚀 Projetos em destaque
 
-| Project | What it does | Stack | Link |
+| Projeto | O que faz | Stack | Link |
 |:--|:--|:--|:--:|
-| 🤖 **Saphire** | Multi-purpose Discord bot ("a little giant bot") with its own API, databases, translation and AI integration | TypeScript · Discord.js · MongoDB · Redis · Express · Socket.io | [SaphireTS](https://github.com/SaphireBot/SaphireTS) · [API](https://github.com/SaphireBot/API) |
-| 📦 **djs-protofy** | Library published on npm that makes discord.js easier to use through prototypes | TypeScript · Discord.js · npm | [GitHub](https://github.com/Astro-Bunker/djs-protofy) · [npm](https://www.npmjs.com/package/djs-protofy) |
-| 🏗️ **Senac Engineering Platform** | Engineering Committee platform: student project showcase and Digital Manufacturing, for 3D printing requests | Next.js · React · Tailwind · C# .NET · SQL Server · Docker | [Projects](https://projetos.engsenac.com.br) · [Site](https://engsenac.com.br) |
+| 🤖 **Saphire** | Bot de Discord multifuncional ("a little giant bot"), com API própria, banco de dados, tradução e integração com IA | TypeScript · Discord.js · MongoDB · Redis · Express · Socket.io | [SaphireTS](https://github.com/SaphireBot/SaphireTS) · [API](https://github.com/SaphireBot/API) |
+| 📦 **djs-protofy** | Biblioteca publicada no npm que facilita o uso do discord.js por meio de prototypes | TypeScript · Discord.js · npm | [GitHub](https://github.com/Astro-Bunker/djs-protofy) · [npm](https://www.npmjs.com/package/djs-protofy) |
+| 🏗️ **Plataforma das Engenharias Senac** | Plataforma do Comitê das Engenharias: vitrine de projetos dos alunos e Manufatura Digital, para pedidos de impressão 3D | Next.js · React · Tailwind · C# .NET · SQL Server · Docker | [Projetos](https://projetos.engsenac.com.br) · [Site](https://engsenac.com.br) |
 
 ---
 
-## 📊 Stats
+## 📊 Estatísticas
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rodycouto&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodycouto&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rodycouto&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodycouto&layout=compact&theme=github_dark&hide_border=true&langs_count=8&locale=pt-br" alt="Linguagens mais usadas"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=rodycouto&theme=github-dark-blue&hide_border=true" alt="Commit streak"/>
+<img src="https://streak-stats.demolab.com?user=rodycouto&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de commits"/>
 
 </div>
 
 ---
 
-## 🤝 Let's connect
+## 🤝 Vamos conversar
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/rodrigocoutosantos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:rodrigo.couto.santos@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
-<img src="https://komarev.com/ghpvc/?username=rodycouto&style=for-the-badge&color=1f6feb&label=VISITORS" alt="Visitors"/>
+<img src="https://komarev.com/ghpvc/?username=rodycouto&style=for-the-badge&color=1f6feb&label=VISITAS" alt="Visitas"/>
 
 <br/><br/>
 
-### *"Clean code, efficient solutions, and never hurting anyone along the way."*
+### *"Código limpo, solução eficiente e sem prejudicar ninguém no caminho."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="Rodapé"/>
 
 </div>
