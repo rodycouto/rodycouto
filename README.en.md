@@ -18,10 +18,10 @@
 ## 👨‍💻 About me
 
 - 🎓 Studying **Computer Engineering** at **Centro Universitário Senac Santo Amaro** (São Paulo), with an AI emphasis
-- 💼 **IT Intern** at **Minebea**: software development, desktop support, Active Directory and process automation
-- 🏛️ I lead the Logistics division of Senac's **Engineering Committee** and I'm a class representative
+- 💼 **IT Intern** at **Minebea**: platform development, technical support, Active Directory and process automation
+- 🏛️ Logistics division lead at Senac's **Engineering Committee** and class representative
 - 🧠 Interests: **web development**, **artificial intelligence** and **neural networks**
-- 🤖 I've been building Discord bots for years; the biggest one is **Saphire**
+- 🤖 Bot developer for Discord, WhatsApp and more
 - 🎧 Off the keyboard: **Marvel**, **anime** and **music**
 - 📫 Reach me at: **rodrigo.couto.santos@hotmail.com**
 
@@ -43,6 +43,9 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gemini_--_Antigravity-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Maestri-30363D?style=for-the-badge"/>
 </p>
 
 ### 📚 Solid foundation
@@ -73,7 +76,7 @@
 
 | Project | What it does | Stack | Link |
 |:--|:--|:--|:--:|
-| 🤖 **Saphire** | Multi-purpose Discord bot ("a little giant bot") with its own API, databases, translation and AI integration | TypeScript · Discord.js · MongoDB · Redis · Express · Socket.io | [SaphireTS](https://github.com/SaphireBot/SaphireTS) · [API](https://github.com/SaphireBot/API) |
+| 🤖 **Saphire** <sub>(discontinued)</sub> | Multi-purpose Discord bot ("a little giant bot") with its own API, databases, translation and AI integration | TypeScript · Discord.js · MongoDB · Redis · Express · Socket.io | [SaphireTS](https://github.com/SaphireBot/SaphireTS) · [API](https://github.com/SaphireBot/API) |
 | 📦 **djs-protofy** | Library published on npm that makes discord.js easier to use through prototypes | TypeScript · Discord.js · npm | [GitHub](https://github.com/Astro-Bunker/djs-protofy) · [npm](https://www.npmjs.com/package/djs-protofy) |
 | 🏗️ **Senac Engineering Platform** | Engineering Committee platform: student project showcase and Digital Manufacturing, for 3D printing requests | Next.js · React · Tailwind · C# .NET · SQL Server · Docker | [Projects](https://projetos.engsenac.com.br) · [Site](https://engsenac.com.br) |
 
@@ -83,7 +86,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rodycouto&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rodycouto&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodycouto&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <br/>
