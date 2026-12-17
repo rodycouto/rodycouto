@@ -18,10 +18,10 @@
 ## 👨‍💻 Sobre mim
 
 - 🎓 Cursando **Engenharia da Computação** no **Centro Universitário Senac Santo Amaro**, com ênfase em IA
-- 💼 **Estagiário de TI** na **Minebea**: desenvolvimento de software, suporte, Active Directory e automação de processos
-- 🏛️ Lidero a divisão de Logística do **Comitê das Engenharias** do Senac e sou representante de turma
+- 💼 **Estagiário de TI** na **Minebea**: desenvolvimento de plataformas, suporte técnico, Active Directory e automação de processos
+- 🏛️ Líder na divisão de Logística do **Comitê das Engenharias** do Senac e representante de turma
 - 🧠 Interesses: **desenvolvimento web**, **inteligência artificial** e **redes neurais**
-- 🤖 Desenvolvo bots de Discord há anos, o maior deles é a **Saphire**
+- 🤖 Desenvolvedor de bots de Discord, WhatsApp, entre outros
 - 🎧 Fora do código: **Marvel**, **anime** e **música**
 - 📫 Fale comigo: **rodrigo.couto.santos@hotmail.com**
 
